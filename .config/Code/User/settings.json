@@ -39,6 +39,8 @@
   "workbench.startupEditor": "none",
   "workbench.experimental.modernUIEditorTabStyle": "pill",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.experimentalGpuAcceleration": "on",
+  "editor.textMateWebAssembly": true,
   "[css]": {
     "editor.tabSize": 2
   },
